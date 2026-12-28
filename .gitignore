@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+*.class
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Archives & OS files
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+services:
+  mysql:
+    image: mysql:8
+    environment: { MYSQL_ROOT_PASSWORD: velocity, MYSQL_DATABASE: velocity }
+    ports: ["3306:3306"]
+    volumes: ["./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro"]

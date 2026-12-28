@@ -1,0 +1,3 @@
+Soldier.glb, Xbot.glb, RobotExpressive.glb, Michelle.glb: sample models from the three.js repo (examples/models/gltf).
+Soldier/Xbot/Michelle: Mixamo characters/animations (Adobe Mixamo terms). RobotExpressive: Tomás Laulhé, CC0.
+Used as clearly identified temporary sourced assets — verify licensing before commercial release.
